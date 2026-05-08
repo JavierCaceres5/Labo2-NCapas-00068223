@@ -1,0 +1,182 @@
+{
+  "info": {
+    "_postman_id": "7a8bb704-93fa-4a01-b28b-1323aae79f44",
+    "name": "Labo02",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "52569980",
+    "_collection_link": "https://go.postman.co/collection/52569980-7a8bb704-93fa-4a01-b28b-1323aae79f44?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Obtener Todos",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{userAccessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Crear Pirata",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{userAccessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Zoro\",\n    \"bounty\": \"1100000\",\n    \"crew\": \"Sombreros de paja\",\n    \"isAlive\": true\n}\n",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pirates",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Obtener por Id",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{userAccessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/200d672e-953c-41c9-a4b0-14564bba5ce7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "200d672e-953c-41c9-a4b0-14564bba5ce7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Actualizar Pirata",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{userAccessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n    \"name\": \"Portgas\",\n    \"bounty\": 1000000,\n    \"crew\": \"Sombreros de paja\",\n    \"isAlive\": true\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/200d672e-953c-41c9-a4b0-14564bba5ce7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "200d672e-953c-41c9-a4b0-14564bba5ce7"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "Borrar Pirata",
+      "request": {
+        "auth": {
+          "type": "bearer",
+          "bearer": [
+            {
+              "key": "token",
+              "value": "{{userAccessToken}}",
+              "type": "string"
+            }
+          ]
+        },
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/api/pirates/200d672e-953c-41c9-a4b0-14564bba5ce7",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "api",
+            "pirates",
+            "200d672e-953c-41c9-a4b0-14564bba5ce7"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
